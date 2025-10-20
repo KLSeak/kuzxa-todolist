@@ -1,0 +1,195 @@
+body{
+    background-color: pink;
+    background-image: url("https://i.pinimg.com/originals/b8/2f/28/b82f28a7e9c8fcb3868d3d94652c107c.gif");
+    background-size: cover ;
+
+}
+.text{
+    display: inline-block;
+}
+p{
+    font-weight: 400;
+    font-size: 40px;
+    border-right: 3px solid;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: typing 2s, cursor .4s step-end infinite alternate;
+}
+@keyframes cursor {
+    50% {
+        border-color: transparent;
+    }
+}
+@keyframes typing {
+    from {
+        width: 0;
+    }
+}
+.todo-list{
+    border: 1px solid white;
+    border-radius: 10px;
+    height: 80vh;
+    margin: 60px 70px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    font-family: "Poppins", sans-serif;
+}
+h1{
+    font-size: 40px;
+}
+
+button{
+    font-size: 20px;
+    padding: 5px 15px;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+input[type='text']{
+    font-size: 19px;
+    padding: 5px 15px;
+    font-family: "Poppins", sans-serif;
+    border: 1px solid gray;
+    border-radius: 6px;
+    width: 220px;
+    margin-right: 10px;
+}
+.add-btn{
+    background: #8EBA45;
+}
+.add-btn:hover{
+    background: #B6D388;
+}
+.delete-btn{
+    background: #E02828;
+}
+.delete-btn:hover{
+    background: #F09898;
+}
+.move-btn{
+    background: #28AFE0;
+}
+.move-btn:hover{
+    background: #98D9F0;
+}
+ol{
+    padding: 0;
+    width: 70%;
+    margin: 25px auto;
+}
+
+li{
+    font-size: 20px;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 10px;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+.text{
+    flex: 1;
+}
+.delete-btn, .move-btn{
+    padding: 8px 12px;
+    margin-left: 10px;
+}
+
+/* Responsive styles for all devices */
+@media (max-width: 768px) {
+    body{
+        background-attachment: fixed;
+    }
+    .todo-list {
+        margin: 20px 10px;
+        height: auto;
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    input[type='text'] {
+        width: 80%;
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+
+    ol {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .text {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .delete-btn,
+    .move-btn {
+        margin-left: 0;
+        margin-right: 10px;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 1023px) {
+    body{
+        background-attachment: fixed;
+    }
+    .todo-list {
+        margin: 30px 20px;
+        padding: 20px;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    input[type='text'] {
+        width: 80%;
+        font-size: 17px;
+    }
+
+    button {
+        font-size: 18px;
+        padding: 6px 12px;
+    }
+
+    ol {
+        width: 90%;
+    }
+
+    .text {
+        margin-bottom: 10px;
+    }
+
+    .delete-btn,
+    .move-btn {
+        margin-left: 10px;
+        margin-bottom: 5px;
+    }
+}
+
+@media (max-width: 470px){
+    .add-btn{
+        width: 100px;
+    }
+    .delete-btn, .move-btn{
+       font-size: 13px;
+    }
+    li{
+        font-size: 15px;
+    }
+}
+
